@@ -1,0 +1,23 @@
+0 verbose cli /Users/adem_tsranchaliev/.nvm/versions/node/v16.13.0/bin/node /opt/homebrew/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.2
+2 info using node@v16.13.0
+3 warn cli npm v10.9.2 does not support Node.js v16.13.0. This version of npm supports the following node versions: `^18.17.0 || >=20.5.0`. You can find the latest version at https://nodejs.org/.
+4 silly config load:file:/opt/homebrew/lib/node_modules/npm/npmrc
+5 silly config load:file:/Users/adem_tsranchaliev/Desktop/.npmrc
+6 silly config load:file:/Users/adem_tsranchaliev/.npmrc
+7 silly config load:file:/opt/homebrew/etc/npmrc
+8 verbose title npm exec @angular/cli@14.2.12 new didaem-site --style=scss --routing --skip-git --directory /Users/adem_tsranchaliev/Desktop/didaem-online/interior/didaem-site
+9 verbose argv "exec" "--yes" "--" "@angular/cli@14.2.12" "new" "didaem-site" "--style=scss" "--routing" "--skip-git" "--directory" "/Users/adem_tsranchaliev/Desktop/didaem-online/interior/didaem-site"
+10 verbose logfile logs-max:10 dir:/Users/adem_tsranchaliev/Desktop/didaem-online/interior/.npm-cache/_logs/2026-01-20T20_59_58_677Z-
+11 verbose logfile /Users/adem_tsranchaliev/Desktop/didaem-online/interior/.npm-cache/_logs/2026-01-20T20_59_58_677Z-debug-0.log
+12 silly logfile done cleaning log files
+13 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+14 http fetch GET 200 https://registry.npmjs.org/@angular%2fcli 307ms (cache revalidated)
+15 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+16 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+17 verbose cwd /Users/adem_tsranchaliev/Desktop
+18 verbose os Darwin 25.2.0
+19 verbose node v16.13.0
+20 verbose npm  v10.9.2
+21 verbose exit 1
+22 verbose code 1
