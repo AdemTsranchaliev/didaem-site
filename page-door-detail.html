@@ -1,1055 +1,216 @@
 <!DOCTYPE html>
-<!--
-Template name: Interior
-Template author: FreeBootstrap.net
-Author website: https://freebootstrap.net/
-License: https://freebootstrap.net/license
--->
 <html lang="bg">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Детайли за врата | ДИДАЕМ</title>
-
-    <!-- ======= Favico =======-->
-    <link rel="icon" href="favico.ico">
-    <!-- End Fav Ico-->
-
-    <!-- ======= Custom/Google Font =======-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <!-- End Google Font-->
-
-    <!-- ======= Styles =======-->
-    <link href="assets/vendors/bootstrap/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendors/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="assets/vendors/glightbox/glightbox.min.css" rel="stylesheet">
-    <link href="assets/vendors/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <link href="assets/vendors/aos/aos.css" rel="stylesheet">
-    <!-- End Styles-->
-
-    <!-- ======= Theme Style =======-->
-    <link href="assets/css/onepage.css" rel="stylesheet">
-    <!-- End Theme Style-->
-  </head>
-  <body class="catalog-page">
-    <!-- ======= Site Wrap =======-->
-    <div class="site-wrap">
-      <!-- ======= Header =======-->
-      <header class="fbs__net-navbar navbar navbar-expand-lg bg-white shadow-sm" aria-label="freebootstrap.net navbar">
-        <div class="container d-flex align-items-center justify-content-between">
-          <!-- Start Logo-->
-          <a class="navbar-brand w-auto" href="index.html">
-            <!-- logo dark--><img class="logo dark img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-            <!-- logo light--><img class="logo light img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-          </a>
-          <!-- End Logo-->
-
-          <!-- Start offcanvas-->
-          <div class="offcanvas offcanvas-start w-75" id="fbs__net-navbars" tabindex="-1" aria-labelledby="fbs__net-navbarsLabel">
-            <div class="offcanvas-header">
-              <div class="offcanvas-header-logo">
-                <a class="logo-link" id="fbs__net-navbarsLabel" href="index.html">
-                  <!-- logo dark--><img class="logo dark img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-                  <!-- logo light--><img class="logo light img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-                </a>
-              </div>
-              <button class="btn-close btn-close-black" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            </div>
-
-            <div class="offcanvas-body align-items-lg-center">
-              <ul class="navbar-nav nav ms-auto pe-lg-3 mb-2 mb-lg-0">
-                <li class="nav-item"><a class="nav-link" href="index.html#home">НАЧАЛО</a></li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="doorsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">ВРАТИ</a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html">Каталог</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=bulgarian">Български</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=china">Китайски</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=turkish">Турски</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=bath">За баня</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=service">Сервизни</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item"><a class="nav-link" href="index.html#laminate">ЛАМИНИРАН ПАРКЕТ</a></li>
-                <li class="nav-item"><a class="nav-link" href="page-about.html">За нас</a></li>
-                <li class="nav-item"><a class="nav-link" href="page-contact.html">Контакт</a></li>
-              </ul>
-            </div>
-
-            <button class="fbs__net-navbar-toggler justify-content-center align-items-center ms-auto" data-bs-toggle="offcanvas" data-bs-target="#fbs__net-navbars" aria-controls="fbs__net-navbars" aria-label="Toggle navigation" aria-expanded="false">
-              <svg class="fbs__net-icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="21" x2="3" y1="6" y2="6"></line>
-                <line x1="15" x2="3" y1="12" y2="12"></line>
-                <line x1="17" x2="3" y1="18" y2="18"></line>
-              </svg>
-              <svg class="fbs__net-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 6 6 18"></path>
-                <path d="m6 6 12 12"></path>
-              </svg>
-            </button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Врата Пазарджик | ДИДАЕМ</title>
+  <meta name="description" content="Модел врата от каталога на ДИДАЕМ — доставка и монтаж на врати в Пазарджик. Запитване и оглед.">
+  <meta name="keywords" content="врата Пазарджик, блиндирана врата, интериорна врата, монтаж на врати Пазарджик, ДИДАЕМ">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://didaem.com/page-door-detail.html">
+  <meta property="og:locale" content="bg_BG">
+  <meta property="og:type" content="product">
+  <meta property="og:site_name" content="ДИДАЕМ">
+  <meta property="og:title" content="Врата Пазарджик | ДИДАЕМ">
+  <meta property="og:description" content="Доставка и монтаж на врати в Пазарджик — вижте модела и направете запитване.">
+  <meta property="og:url" content="https://didaem.com/page-door-detail.html">
+  <meta property="og:image" content="https://didaem.com/assets/images/interior__project-img-4-min.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Врата Пазарджик | ДИДАЕМ">
+  <meta name="twitter:description" content="Доставка и монтаж на врати в Пазарджик.">
+  <meta name="twitter:image" content="https://didaem.com/assets/images/interior__project-img-4-min.jpg">
+  <link rel="icon" href="favico.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/css/didaem.css?v=42" rel="stylesheet">
+</head>
+<body data-page="door" class="is-now">
+  <header class="site-header site-header--now">
+    <div class="wrap header__inner">
+      <a class="logo" href="index.html"><img src="assets/images/logo.png" alt="ДИДАЕМ"></a>
+      <button class="menu-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="siteNav"><span></span></button>
+            <nav class="site-nav" id="siteNav">
+        <div class="nav-drop">
+          <a class="nav-drop__main" href="catalog-blind-doors.html" data-nav="doors">Врати</a>
+          <button class="nav-drop__btn" type="button" aria-label="Подкатегории врати" aria-expanded="false"></button>
+          <div class="nav-drop__menu">
+            <a href="catalog-blind-doors.html">Всички врати</a>
+            <a href="catalog-blind-doors.html?production=bulgarian">Български</a>
+            <a href="catalog-blind-doors.html?production=turkish">Турски</a>
+            <a href="catalog-blind-doors.html?production=china">Китайски</a>
+            <a href="catalog-blind-doors.html?category=bath">За баня</a>
+            <a href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a>
+            <a href="catalog-blind-doors.html?category=service">Сервизни</a>
           </div>
         </div>
-      </header>
-      <!-- End Header-->
-
-      <!-- ======= Main =======-->
-      <main>
-        <section class="section page-title">
-          <div class="container">
-            <div class="row align-items-center g-4">
-              <div class="col-lg-8">
-                <h1 class="fw-bold mb-3" id="doorHeroModel">Модел</h1>
-                <p class="mb-0" id="doorHeroSummary">Детайли за избрания модел.</p>
-              </div>
-              <div class="col-lg-4 text-lg-end">
-                <a class="btn btn-outline-primary rounded-pill px-4" href="catalog-blind-doors.html">Назад към каталога</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section">
-          <div class="container">
-            <div class="row g-5">
-              <div class="col-12 d-none" id="doorNotFound">
-                <div class="alert alert-warning mb-0">
-                  Няма данни за избрания продукт. Върнете се към каталога.
-                </div>
-              </div>
-              <div class="col-lg-6">
-                <img class="img-fluid rounded-4 shadow-sm" id="doorImage" src="assets/images/doors/placeholder.png" alt="Детайли за врата">
-              </div>
-              <div class="col-lg-6">
-                <h2 class="fw-bold mb-3">Основни данни</h2>
-                <div class="table-responsive">
-                  <table class="table table-borderless align-middle mb-3">
-                    <tbody>
-                      <tr>
-                        <td class="fw-semibold">Модел</td>
-                        <td id="doorModel">-</td>
-                      </tr>
-                      <tr>
-                        <td class="fw-semibold">Производство</td>
-                        <td id="doorOrigin">-</td>
-                      </tr>
-                      <tr>
-                        <td class="fw-semibold">Цвят</td>
-                        <td id="doorColor">-</td>
-                      </tr>
-                      <tr>
-                        <td class="fw-semibold">Размер</td>
-                        <td id="doorSize">-</td>
-                      </tr>
-                      <tr>
-                        <td class="fw-semibold">Цена</td>
-                        <td id="doorPrice">По запитване</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <h3 class="fs-5 fw-bold mb-3">Сигурност и заключване</h3>
-                <ul class="list-unstyled d-flex flex-column gap-2" id="doorHighlights"></ul>
-
-                <p class="mt-4">За наличност, цена и срок на доставка свържете се с нас. Предлагаме оглед, доставка и монтаж.</p>
-                <div class="d-flex flex-wrap gap-3 mt-3">
-                  <a class="btn btn-primary rounded-pill px-4" id="doorInquiryLink" href="page-contact.html">Запитване</a>
-                  <a class="btn btn-outline-primary rounded-pill px-4" href="tel:+359895962377">Обади се</a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section pt-0">
-          <div class="container">
-            <div class="row g-4">
-              <div class="col-lg-8">
-                <h2 class="fw-bold mb-3">Описание</h2>
-                <div id="doorDescription"></div>
-              </div>
-              <div class="col-lg-4">
-                <div class="p-4 bg-white rounded-4 shadow-sm" id="doorIncludedBlock">
-                  <h3 class="fs-5 fw-bold mb-3">Комплектът включва</h3>
-                  <ul class="list-unstyled d-flex flex-column gap-2 mb-0" id="doorIncludedList"></ul>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ======= Footer =======-->
-        <footer class="footer pt-5 pb-5">
-          <div class="container">
-            <div class="row justify-content-between mb-5 g-xl-5">
-              <div class="col-md-4 mb-5 mb-lg-0">
-                <h3 class="mb-3 fw-bold">За нас</h3>
-                <p class="mb-4">Магазин ДИДАЕМ предлага блиндирани и интериорни врати, ламиниран паркет и решения за вътрешни ремонти.</p>
-                <div class="d-flex gap-2 flex-row social"><a class="d-flex justify-content-center align-items-center" href="https://www.facebook.com/profile.php?id=100057073434895"><i class="bi bi-facebook"> </i></a></div>
-              </div>
-              <div class="col-md-7">
-                <div class="row g-2">
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
-                    <h3 class="mb-3 fw-bold">Информация</h3>
-                    <ul class="list-unstyled">
-                      <li><a href="index.html#home">Начало</a></li>
-                      <li><a href="index.html#categories">Категории</a></li>
-                      <li><a href="index.html#doors">Врати</a></li>
-                      <li><a href="index.html#laminate">Ламиниран паркет</a></li>
-                      <li><a href="page-contact.html">Контакт</a></li>
-                    </ul>
-                  </div>
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
-                    <h3 class="mb-3 fw-bold">Каталог</h3>
-                    <ul class="list-unstyled">
-                      <li><a href="catalog-blind-doors.html">Каталог врати</a></li>
-                      <li><a href="index.html#doors">Най-продавани</a></li>
-                    </ul>
-                  </div>
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-contact">
-                    <h3 class="mb-3 fw-bold">Контакт</h3>
-                    <a class="d-flex mb-3" href="mailto:diadem@abv.bg"><i class="bi bi-envelope-fill me-3"></i><span>diadem@abv.bg</span></a><a class="d-flex mb-3" href="https://www.facebook.com/profile.php?id=100057073434895"><i class="bi bi-facebook me-3"></i><span>Facebook</span></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="row credits pt-3">
-              <div class="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
-                <!--
-                Note:
-                =>>> Please keep all the footer links intact. <<<=
-                =>>> You can only remove the links if you buy the pro version. <<<=
-                =>>> Buy the pro version, which includes a functional PHP/AJAX contact form and many additional features.: https://freebootstrap.net/template/interior-premium-free-bootstrap-template-for-modern-architecture-interior/ <<<=
-                -->
-                &copy;
-                <span id="year"></span> ДИДАЕМ.
-                 Всички права запазени. Дизайн: <a href="https://freebootstrap.net">FreeBootstrap.net</a>
-              </div>
-              <div class="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-3"><a href="#">Общи условия</a><a href="#">Политика за поверителност</a></div>
-            </div>
-          </div>
-        </footer>
-        <!-- End Footer-->
-      </main>
+        <a href="page-laminate.html" data-nav="laminate">Паркет</a>
+        <a href="page-repairs.html" data-nav="repairs">Ремонти</a>
+        <a href="page-about.html" data-nav="about">За нас</a>
+        <a href="page-contact.html" data-nav="contact">Контакт</a>
+        <a class="nav-cta" href="tel:+359895962377">089 596 2377</a>
+      </nav>
     </div>
+  </header>
 
-    <!-- ======= Back to Top =======-->
-    <button id="back-to-top"><i class="bi bi-arrow-up-short"></i></button>
-    <!-- End Back to top-->
+  <main>
+    <p class="wrap door-missing" id="doorMissing" hidden>
+      Този модел не е намерен.
+      <a href="catalog-blind-doors.html">Към каталога</a>
+    </p>
 
-    <!-- ======= Javascripts =======-->
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendors/gsap/gsap.min.js"></script>
-    <script src="assets/vendors/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/vendors/isotope/isotope.pkgd.min.js"></script>
-    <script src="assets/vendors/glightbox/glightbox.min.js"></script>
-    <script src="assets/vendors/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendors/aos/aos.js"></script>
-    <script src="assets/vendors/purecounter/purecounter.js"></script>
-    <script src="assets/js/custom.js"></script>
-    <script>
-      const yearEl = document.getElementById("year");
-      if (yearEl) yearEl.textContent = new Date().getFullYear();
-    </script>
-    <script id="doorsData" type="application/json">
-[
-   {
-      "-id":"4e233f0e-5957-4d1d-80d6-500f2810b79f",
-      "-model":"Т-901",
-      "-color":"Арктика",
-      "-size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "-description":"Този модел е с шест активни и осем пасивни шипа, които влизат в касата при затваряне. Има две независими заключващи системи, всяка с по три активни шипа, освен това е добавена и трета скрита ключалка тип „Резе“ от вътрешната страна на крилото. За вратата се предлага опоционално обличане на металната каса с MDF плоскост в четирите цветове в четирите цвята на серията – Арктика, Виктория, Венге, Дъб Вераде. В комплекта са включени: крило и регулируема каса, гумено уплътнение, пълен обков – секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Елеганс",
-      "-category":"turkish-inner"
-   },
-   {
-      "id":"f73f9e99-7b2f-4e3b-8974-c9dc48544bda",
-      "model":"Т-902",
-      "color":"Дъб Вераде",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"Този модел е с шест активни и осем пасивни шипа, които влизат в касата при затваряне. Има две независими заключващи системи, всяка с по три активни шипа, освен това е добавена и трета скрита ключалка тип „Резе“ от вътрешната страна на крилото. За вратата се предлага опоционално обличане на металната каса с MDF плоскост в четирите цветове в четирите цвята на серията – Арктика, Виктория, Венге, Дъб Вераде. В комплекта са включени: крило и регулируема каса, гумено уплътнение, пълен обков – секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Елеганс",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"0df86ace-9196-4572-9db8-8cd80dc1cc1a",
-      "model":"Т-909",
-      "color":"Тъмен орех",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"Този модел е с шест активни и осем пасивни шипа, които влизат в касата при затваряне. Има две независими заключващи системи, всяка с по три активни шипа, освен това е добавена и трета скрита ключалка тип „Резе“ от вътрешната страна на крилото. За вратата се предлага опоционално обличане на металната каса с MDF плоскост в четирите цветове в четирите цвята на серията – Арктика, Виктория, Венге, Дъб Вераде. В комплекта са включени: крило и регулируема каса, гумено уплътнение, пълен обков – секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг). ",
-      "serie":"Елеганс",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"c8d5e73c-0abc-4eb6-9c44-ed5a4e2da99d",
-      "model":"Т-910",
-      "color":"Виктория",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"Този модел е с шест активни и осем пасивни шипа, които влизат в касата при затваряне. Има две независими заключващи системи, всяка с по три активни шипа, освен това е добавена и трета скрита ключалка тип „Резе“ от вътрешната страна на крилото. За вратата се предлага опоционално обличане на металната каса с MDF плоскост в четирите цветове в четирите цвята на серията – Арктика, Виктория, Венге, Дъб Вераде. В комплекта са включени: крило и регулируема каса, гумено уплътнение, пълен обков – секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг). ",
-      "serie":"Елеганс",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"ceda437b-e6cb-4305-8447-f4f5859c1d75",
-      "model":"Т-905",
-      "color":"Венге",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"Предимството на този модел е вградената алармена система с дистанционно управление. Има централна заключваща система – осем точково централно заключване с осем активни шипа (седем встрани и един горе). Моделът е с по-висок клас защита и с цел по-голяма сигурност е добавена трета скрита ключалка тип „Резе“ от вътрешната страна на крилото. В комплекта са включени: крило и регулируема каса, гумено уплътнение, пълен обков – секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг). ",
-      "serie":"Елеганс",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"fb2b3b64-e9d1-47fc-af0d-2ab8dd45d9ef",
-      "model":"Т-305",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: крило, регулируема каса, гумено уплътнение, пълен обков - секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка с метално чукче, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Класик",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"1f68bde3-a3ab-4ab8-8f0a-b60a10d3d323",
-      "model":"Т-369",
-      "color":"Африка",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: крило, регулируема каса, гумено уплътнение, пълен обков - секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка с метално чукче, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Класик",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"3ca7b7d8-68a8-4037-b60f-1578480bfcc4",
-      "model":"Т-503",
-      "color":"Тъмен орех/Лак",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"В комплекта са включени: крило, регулируема каса, гумено уплътнение, пълен обков - секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка с метално чукче, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "showPrice":false,
-      "description":"",
-      "serie":"Класик",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"f9e5cce5-33d1-4e31-81e1-26d5e5e7f362",
-      "model":"Т-505",
-      "color":"Тъмен орех/Лак",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: крило, регулируема каса, гумено уплътнение, пълен обков - секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка с метално чукче, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Класик",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"8a7e7922-424d-4588-b01c-ede8482694cc",
-      "model":"Т-686",
-      "color":"Спарта",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: крило, регулируема каса, гумено уплътнение, пълен обков - секретни брави, секретни патрона с по три ключа, бронировки против разбиване, две дръжки (една активна и втора пасивна, шпионка с метално чукче, пасивни шипове от страната на пантите, три броя регулируеми панти, метален Г-образен профил на прага, върху който се изгражда основния праг).",
-      "serie":"Класик",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"9f79c3ac-30e6-4b05-96ba-b88e57df74a5",
-      "model":"1001",
-      "color":"Венге",
-      "size":"90/200, зид – до 34см",
-      "price":"",
-      "showPrice":false,
-      "description":"Коплектът включва:  Крило и регулируема каса (за зид до 360 мм) гумено уплътнение за крило и каса, пълен обков – секретни брави, секретни патрони с по три ключа, бронировки против разбиване, две дръжки, шпионка, шест противовзломни шипа, три броя панти, три броя планки с щоков монтаж, метален Г-образен профил на прага, върху който се изгражда основният праг, облечено уширение за каса и прилежащи первази.",
-      "serie":"Модерн",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"9dfa2c5c-d91e-48cf-8e8a-09e615382de9",
-      "model":"1002",
-      "color":"Сив дъб",
-      "size":"90/200, зид – до 34см",
-      "price":"",
-      "showPrice":false,
-      "description":"Коплектът включва:  Крило и регулируема каса (за зид до 360 мм) гумено уплътнение за крило и каса, пълен обков – секретни брави, секретни патрони с по три ключа, бронировки против разбиване, две дръжки, шпионка, шест противовзломни шипа, три броя панти, три броя планки с щоков монтаж, метален Г-образен профил на прага, върху който се изгражда основният праг, облечено уширение за каса и прилежащи первази.",
-      "serie":"Модерн",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"f699eb84-58a7-4cc6-8a3a-d5dc275bc174",
-      "model":"1003",
-      "color":"Кавказ",
-      "size":"90/200, зид – до 34см",
-      "price":"",
-      "showPrice":false,
-      "description":"Коплектът включва:  Крило и регулируема каса (за зид до 360 мм) гумено уплътнение за крило и каса, пълен обков – секретни bрави, секретни патрони с по три ключа, бронировки против разбиване, две дръжки, шпионка, шест противовзломни шипа, три броя панти, три броя планки с щоков монтаж, метален Г-образен профил на прага, върху който се изгражда основният праг, облечено уширение за каса и прилежащи первази.",
-      "serie":"Модерн",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"8bedc343-9419-4403-ad19-b0415120a8fc",
-      "model":"Т-100",
-      "color":"Бял",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"b42e04b8-2a23-46b1-a28d-03eeaae90a66",
-      "model":"Т-100",
-      "color":"Антик",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"3d050b22-14fc-40f8-9647-5f45c05ebefb",
-      "model":"Т-100",
-      "color":"Спарта",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"c6aa3806-0062-4efa-885d-6e0c79e838a4",
-      "model":"Т-100",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"ba371111-34e9-4e7c-8c99-e239f24c1db9",
-      "model":"Т-100",
-      "color":"Африка",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"d89763d3-6f7d-44dc-a2fb-7d0f4f57a490",
-      "model":"Т-102",
-      "color":"Бял",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"e9e83bf1-b258-4c3f-82ee-45979753d546",
-      "model":"Т-102",
-      "color":"Спарта",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"f10c1bc1-35f1-4033-a06e-cc96732bd5dd",
-      "model":"Т-102",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"8d6cb8cf-11bc-4529-87e5-743ec3d66dc6",
-      "model":"Т-102",
-      "color":"Африка",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"9651abee-5ed6-43f0-8281-b3efaf212c83",
-      "model":"Т-110",
-      "color":"Спарта",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"f6e39974-2c29-4b86-9694-ed4ca4a55ad9",
-      "model":"Т-110",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"5c2f1d84-4fc7-4753-8fce-8b98531ac0a0",
-      "model":"Т-110",
-      "color":"Африка",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"326d789b-24eb-401d-9746-13b40b0a5000",
-      "model":"Т-111",
-      "color":"Черна перла",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"786c5da0-a6f3-4886-a29e-0a6da2746d04",
-      "model":"Т-587",
-      "color":"Зебра",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"961db632-bc5f-4d33-a7a1-e404211af1b1",
-      "model":"Т-587",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"009ff500-36ad-4619-aef4-06aca1dc6e7c",
-      "model":"Т-108",
-      "color":"Зебра",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"bbf59c98-09d4-4ac9-ba86-6606abc3edb4",
-      "model":"Т-109",
-      "color":"Тъмен орех/Лак",
-      "size":"90/200, зид – до 34см, до 50см | 86/197, зид – до 21см, до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: В комплекта са включени: крило 7см,изработено от : метал, каменна вата и MDF-плоскости, регулируема каса за зид с дебелина до 34см, с фабрично поставено гумено уплътнение по нея, обков : иноксова сатенирана подвижна дръжка за вътрешната страна на вратата и по избор подвижна или пасивна дръжка за външната страна /пасивните дръжки, които предлагаме са два типа – „полумесец“ и „пура“/; шпионка с метално чукче; панти, два секретни патрона с по три ключа; трета допълнителна ключалка; бронировка на патрона с вдлъбнати капачки против разбиване; от страната на пантите крилото е подсилено с шест пасивни шипа, които при затворено положение на вратата са скрити в касата.",
-      "serie":"Панел",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"f595bc2a-cec5-421c-ac2f-eced072751ad",
-      "model":"TP-003",
-      "color":"Черна перла",
-      "size":"94/201",
-      "price":"",
-      "showPrice":false,
-      "description":"Комплектът включва: Метална каса; Крило; Два секретни патрона; Гумено уплътнение за крило и каса; Три броя регулируеми панти; Капачка против разбиване и бронировка на патрона; Три противовзломни шипа; Метален Г-образен профил на прага; Две независими заключващи системи; Ключове – три секретни и пет секретни ямкови за по-висока защита; Иноксови сатенирани активни дръжки; Шпионка.",
-      "serie":"Хармония",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"a341ce37-72f5-4d5e-9eb6-ac2131fd3319",
-      "model":"TP-005",
-      "color":"Савана",
-      "size":"94/201",
-      "price":"",
-      "showPrice":false,
-      "description":"Комплектът включва: Метална каса; Крило; Два секретни патрона; Гумено уплътнение за крило и каса; Три броя регулируеми панти; Капачка против разбиване и бронировка на патрона; Три противовзломни шипа; Метален Г-образен профил на прага; Две независими заключващи системи; Ключове – три секретни и пет секретни ямкови за по-висока защита; Иноксови сатенирани активни дръжки; Шпионка.",
-      "serie":"Хармония",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"febc4d3f-4910-4948-afa9-9580a29ecc6b",
-      "model":"402",
-      "color":"Сунта",
-      "size":"88/200,  зид – до 13см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Нерегулируема метална каса; Гумено уплътнение; Обков: иноксови сатенирани подвижни дръжки; шпионка; три броя панти; Две независими заключващи системи; Два секретни патрона, единия от които е ямков; Капачка против разбиване и бронировка; Три противовзломни шипа; Ключове: три секретни и три секретни ямкови за по-висока защита; Вграден праг;",
-      "serie":"Але",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"0a273346-68b7-4a2c-8b3a-d526b85f12ff",
-      "model":"403",
-      "color":"Венге",
-      "size":"88/200,  зид – до 13см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Нерегулируема метална каса; Гумено уплътнение; Обков: иноксови сатенирани подвижни дръжки; шпионка; три броя панти; Две независими заключващи системи; Два секретни патрона, единия от които е ямков; Капачка против разбиване и бронировка; Три противовзломни шипа; Ключове: три секретни и три секретни ямкови за по-висока защита; Вграден праг;",
-      "serie":"Але",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"6aa7b974-dd90-427b-a40f-59914fef9642",
-      "model":"404",
-      "color":"Наполи",
-      "size":"88/200,  зид – до 13см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Нерегулируема метална каса; Гумено уплътнение; Обков: иноксови сатенирани подвижни дръжки; шпионка; три броя панти; Две независими заключващи системи; Два секретни патрона, единия от които е ямков; Капачка против разбиване и бронировка; Три противовзломни шипа; Ключове: три секретни и три секретни ямкови за по-висока защита; Вграден праг;",
-      "serie":"Але",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"e7105784-2312-4b4d-b179-69a3be7b5410",
-      "model":"Т-712",
-      "color":"Бял",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Регулируема каса; Гумено уплътнение; Две секретни брави; Два секретни патрона; Ключалка против разбиване с бронировка на патрона; Три секретни и три секретни ямкови ключа; Иноксово сатенирана подвижна дръжка за вътрешната страна; Подвижна или пасивна дръжка за външната страна; Шпионка с метално чукче; Три панти; Две независими заключващи системи; Шест противовзломни шипа; Метален Г-образен профил на прага, върху който се изгражда основния праг.",
-      "serie":"Атмо – за външни условия",
-      "category":"turkish-inner"
-   },{
-      "id":"eb3722fb-9183-48c9-9b63-dcf606d62030",
-      "model":"Т-712",
-      "color":"Златен дъб",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Регулируема каса; Гумено уплътнение; Две секретни брави; Два секретни патрона; Ключалка против разбиване с бронировка на патрона; Три секретни и три секретни ямкови ключа; Иноксово сатенирана подвижна дръжка за вътрешната страна; Подвижна или пасивна дръжка за външната страна; Шпионка с метално чукче; Три панти; Две независими заключващи системи; Шест противовзломни шипа; Метален Г-образен профил на прага, върху който се изгражда основния праг.",
-      "serie":"Атмо – за външни условия",
-      "category":"turkish-inner"
-   },{
-      "id":"801c194e-6b6f-4b27-aaff-f1407cd79950",
-      "model":"Т-712",
-      "color":"Африка",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Регулируема каса; Гумено уплътнение; Две секретни брави; Два секретни патрона; Ключалка против разбиване с бронировка на патрона; Три секретни и три секретни ямкови ключа; Иноксово сатенирана подвижна дръжка за вътрешната страна; Подвижна или пасивна дръжка за външната страна; Шпионка с метално чукче; Три панти; Две независими заключващи системи; Шест противовзломни шипа; Метален Г-образен профил на прага, върху който се изгражда основния праг.",
-      "serie":"Атмо – за външни условия",
-      "category":"turkish-inner"
-   },
-   {
-      "id":"235ac87d-10b3-47f8-82c7-bf35d32f209c",
-      "model":"093-G",
-      "color":"",
-      "size":"96/200",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е PVC фолио.  В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж. ",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"562bd88f-12bc-4a0a-9918-c6c5016d1aed",
-      "model":"132-D1",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е прахова боя. В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж. ",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"5006f72f-bed1-4afe-957c-d63b1c9f4ffb",
-      "model":"137-P",
-      "color":"",
-      "size":"90/200, зид – до 34см, до 50см",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е PVC фолио.  В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж. ",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"f1f323af-33d1-4d52-99b9-c18fbdad978e",
-      "model":"141-5Y",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е PVC фолио. В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"4e255e61-dc34-41dc-bcb4-29ffca817e6d",
-      "model":"666",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е боя/гланц. Вратата е в комплект с крилото; 100мм фиксирана каса; Гумени уплътнения на крилото и касата; Метален обков: брава, иноксови дръжки; Секретен патрон с 5 секретни ключа + 2 монтажни ключа; Допълнителна ключалка тип „резе“ от вътрешната страна; Вградени в касата регулируеми панти; Праг; Крепежни елементи за монтажа на вратата; Шпионка ",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"ac01eadd-69fb-4afd-b2db-163275da63dc",
-      "model":"701-B",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"Покритието на вратата е PVC фолио. В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Комфорт",
-      "category":"china-inner"
-   },
-   {
-      "id":"dd4ac132-3be3-4404-a125-0fb93d2aef21",
-      "model":"703",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"e8b60ef2-940a-46f3-90e4-54cfacb7580c",
-      "model":"018-7",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"7e0619e7-b0c6-4469-bb67-91e3cc76c5f8",
-      "model":"516",
-      "color":"",
-      "size":"90/197 | 90/200",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"8f27dab7-c97b-4d80-964e-66eb6a67a65d",
-      "model":"539",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"",
-      "model":"",
-      "color":"",
-      "size":"",
-      "price":"",
-      "showPrice":false,
-      "description":"",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"3783ff82-ee30-41c1-bc3f-cd81157bf9c1",
-      "model":"602",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"b7e32d87-6b11-4fae-9462-e2764964d6ef",
-      "model":"616 С",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"9cdadc49-e4eb-4daa-820c-67529c24b083",
-      "model":"802-7 ",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж. ",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"19c11c5e-8809-4d7f-b02b-a1b319afb93a",
-      "model":"888",
-      "color":"",
-      "size":"90/197",
-      "price":"",
-      "showPrice":false,
-      "description":"В комплекта са включени: Крило; Каса с первази за от едната страна; Брава; Патрон с пет ключа (плюс два броя-монтажни); Иноксова дръжка; Шпионка; Гумени уплътнeния на крилото и на касата; Четири броя вградени в касата панти и дюбели за монтаж.",
-      "serie":"Уют",
-      "category":"china-inner"
-   },
-   {
-      "id":"",
-      "model":"В 833",
-      "color":"",
-      "size":"",
-      "price":"",
-      "showPrice":false,
-      "description":"",
-      "serie":"Външни условия",
-      "category":"china-inner"
-   }
-]
-    </script>
-    <script>
-      const getDoorParam = (name) => {
-        const params = new URLSearchParams(window.location.search);
-        return params.get(name);
-      };
+    <section class="door-page" id="doorLayout" hidden>
+      <div class="wrap">
+        <nav class="door-crumb" aria-label="Навигация">
+          <a href="catalog-blind-doors.html" id="doorBackLink">← Каталог</a>
+          <span aria-hidden="true">/</span>
+          <a href="catalog-blind-doors.html" id="doorSerieLink">Серия</a>
+          <span aria-hidden="true">/</span>
+          <span id="doorCrumbModel">Модел</span>
+        </nav>
 
-      const normalizeDoor = (item) => ({
-        id: item.id || item["-id"] || "",
-        model: item.model || item["-model"] || "",
-        color: item.color || item["-color"] || "",
-        size: item.size || item["-size"] || "",
-        price: item.price || "",
-        showPrice: item.showPrice === true,
-        description: item.description || item["-description"] || "",
-        serie: item.serie || item["-serie"] || "",
-        category: item.category || item["-category"] || ""
-      });
+        <div class="door">
+          <div class="door__stage">
+            <img id="doorImage" alt="">
+          </div>
 
-      const getEmbeddedJson = (id) => {
-        const element = document.getElementById(id);
-        if (!element) return null;
-        const raw = element.textContent.trim();
-        if (!raw) return null;
-        try {
-          return JSON.parse(raw);
-        } catch (error) {
-          console.warn(`Invalid embedded JSON: ${id}`, error);
-          return null;
-        }
-      };
+          <div class="door__buy">
+            <p class="now-label" id="doorKicker">Серия</p>
+            <h1 id="doorTitle">Врата</h1>
+            <p class="door__lead" id="doorLead"></p>
 
-      const fetchJsonWithFallback = async (paths) => {
-        let lastError;
-        for (const path of paths) {
-          try {
-            const response = await fetch(path, { cache: "no-store" });
-            if (!response.ok) {
-              lastError = new Error(`${path}: ${response.status}`);
-              continue;
-            }
-            return await response.json();
-          } catch (error) {
-            lastError = error;
-          }
-        }
-        throw lastError || new Error("Failed to load JSON");
-      };
+            <div class="door__chips" id="doorChips"></div>
 
-      const splitSentences = (text, max = 3) => {
-        if (!text) return [];
-        const rawParts = text.split(/\. +/).map((part) => part.trim()).filter(Boolean);
-        return rawParts.slice(0, max).map((part) => (part.endsWith(".") ? part : `${part}.`));
-      };
+            <div class="door__price">
+              <div class="door__price-copy">
+                <span>Цена</span>
+                <strong id="doorPrice">По запитване</strong>
+              </div>
+              <p>Ще ви дадем точна оферта след кратка консултация.</p>
+            </div>
 
-      const extractIncludedItems = (text) => {
-        if (!text) return [];
-        const markers = ["В комплекта са включени:", "Комплектът включва:"];
-        let startIndex = -1;
-        let markerLength = 0;
-        for (const marker of markers) {
-          const index = text.indexOf(marker);
-          if (index !== -1) {
-            startIndex = index + marker.length;
-            markerLength = marker.length;
-            break;
-          }
-        }
-        if (startIndex === -1) return [];
-        let included = text.slice(startIndex);
-        const endIndex = included.indexOf(".");
-        if (endIndex !== -1) {
-          included = included.slice(0, endIndex);
-        }
-        return included
-          .split(/[;,]/)
-          .map((item) => item.trim())
-          .filter(Boolean);
-      };
+            <div class="door-specs" id="doorSpecs" aria-label="Основни данни"></div>
 
-      const setText = (id, value, fallback = "-") => {
-        const element = document.getElementById(id);
-        if (!element) return;
-        element.textContent = value || fallback;
-      };
+            <div class="door-features">
+              <h2 class="door-block-title">
+                <span class="door-ico" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4L7.5 16.7l.9-5L4.8 8.2l5-.7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                </span>
+                В резюме
+              </h2>
+              <ul class="door__points" id="doorHighlights"></ul>
+            </div>
 
-      const getOriginLabel = (category) => {
-        const value = (category || "").toLowerCase();
-        if (value.includes("turkish")) return "Турско производство";
-        if (value.includes("china")) return "Китайско производство";
-        if (value.includes("bulgarian") || value.includes("bg")) return "Българско производство";
-        return "Производство по заявка";
-      };
+            <div class="door__actions">
+              <a class="btn btn--dark" id="doorInquiryLink" href="page-contact.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16v11H4v-11Zm0 0 8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                Запитване
+              </a>
+              <a class="btn btn--line" href="tel:+359895962377">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 4.8c.5-1 1.7-1.3 2.6-.7l1.6 1.1c.8.5 1 1.5.5 2.3l-.8 1.2a12.5 12.5 0 0 0 4.4 4.4l1.2-.8c.8-.5 1.8-.3 2.3.5l1.1 1.6c.6.9.3 2.1-.7 2.6l-1.3.7c-1 .5-2.2.3-3.1-.4A16.8 16.8 0 0 1 6.9 9.2c-.7-.9-.9-2.1-.4-3.1l.7-1.3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+                Обади се
+              </a>
+            </div>
 
-      const renderDoor = (door) => {
-        if (!door) return;
-        const title = `${door.serie} / ${door.model}`.replace(/^\s*\/\s*|\s*\/\s*$/g, "");
-        const imageUrl = `assets/images/doors/${door.id}.png`;
-        const heroSummary = splitSentences(door.description, 1)[0] || "Детайли за избрания модел.";
+            <ul class="door-trust" aria-label="Как работим">
+              <li>
+                <span class="door-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M3 14.5 12 8l9 6.5M5.5 13v6.5h13V13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 19.5v-4h5v4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+                <div><strong>Доставка</strong><span>до адрес в Пазарджик</span></div>
+              </li>
+              <li>
+                <span class="door-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M14.5 5.5 18.5 9.5M4.5 18.5l1.2-4.3L14.8 5.1a2 2 0 0 1 2.8 0l1.3 1.3a2 2 0 0 1 0 2.8L9.8 18.3 5.5 19.5l-1-1Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+                <div><strong>Монтаж</strong><span>от наш екип</span></div>
+              </li>
+              <li>
+                <span class="door-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M8 10.5h8M8 14h5M7 5.5h10a2 2 0 0 1 2 2v11l-4-2.2H7a2 2 0 0 1-2-2v-6.8a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+                <div><strong>Консултация</strong><span>без ангажимент</span></div>
+              </li>
+            </ul>
+          </div>
+        </div>
 
-        setText("doorHeroModel", door.model, "Модел");
-        setText("doorHeroSummary", heroSummary, "Детайли за избрания модел.");
+        <div class="door-extra">
+          <article class="door-panel" id="doorDescriptionBlock">
+            <h2 class="door-block-title">
+              <span class="door-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7 5.5h10a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 9.5h7M8.5 13h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              Повече за модела
+            </h2>
+            <div id="doorDescription"></div>
+          </article>
 
-        setText("doorModel", door.model);
-        setText("doorOrigin", getOriginLabel(door.category));
-        setText("doorColor", door.color || "По избор");
-        setText("doorSize", door.size || "По заявка");
-        setText("doorPrice", door.showPrice && door.price ? door.price : "По запитване");
+          <article class="door-panel" id="doorIncludedBlock" hidden>
+            <h2 class="door-block-title">
+              <span class="door-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M7.5 8.5h9l.8 10.2a1.5 1.5 0 0 1-1.5 1.6H8.2a1.5 1.5 0 0 1-1.5-1.6L7.5 8.5Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5" stroke="currentColor" stroke-width="1.8"/></svg></span>
+              Какво получавате
+            </h2>
+            <ul class="included" id="doorIncludedList"></ul>
+          </article>
 
-        const image = document.getElementById("doorImage");
-        if (image) {
-          image.src = imageUrl;
-          image.alt = title || "Детайли за врата";
-        }
+          <article class="door-panel door-panel--serie" id="serieInfo" hidden>
+            <p class="now-label">Серия</p>
+            <h2 id="serieTitle"></h2>
+            <p class="door-serie__tagline" id="serieTagline"></p>
+            <p id="serieDescription"></p>
+            <ul class="serie-note__highlights" id="serieHighlights" hidden></ul>
+            <a class="door-serie__link" id="serieCatalogLink" href="catalog-blind-doors.html">
+              Виж всички модели от серията
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        const highlightList = document.getElementById("doorHighlights");
-        if (highlightList) {
-          const highlights = splitSentences(door.description, 3);
-          highlightList.innerHTML = highlights
-            .map(
-              (item) =>
-                `<li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>${item}</span></li>`
-            )
-            .join("");
-        }
-
-        const description = document.getElementById("doorDescription");
-        if (description) {
-          description.innerHTML = "";
-          const sentences = splitSentences(door.description, 6);
-          if (!sentences.length) {
-            const p = document.createElement("p");
-            p.textContent = door.description || "Описание по заявка.";
-            description.appendChild(p);
-          } else {
-            sentences.forEach((sentence) => {
-              const p = document.createElement("p");
-              p.textContent = sentence;
-              description.appendChild(p);
-            });
-          }
-        }
-
-        const includedItems = extractIncludedItems(door.description);
-        const includedList = document.getElementById("doorIncludedList");
-        const includedBlock = document.getElementById("doorIncludedBlock");
-        if (includedList && includedBlock) {
-          if (!includedItems.length) {
-            includedBlock.classList.add("d-none");
-          } else {
-            includedBlock.classList.remove("d-none");
-            includedList.innerHTML = includedItems
-              .map(
-                (item) =>
-                  `<li class="d-flex align-items-start gap-3"><i class="bi bi-check-lg text-primary"></i><span>${item}</span></li>`
-              )
-              .join("");
-          }
-        }
-
-        if (title) {
-          document.title = `${title} | ДИДАЕМ`;
-        }
-
-        const inquiryLink = document.getElementById("doorInquiryLink");
-        if (inquiryLink) {
-          const params = new URLSearchParams();
-          if (door.model) params.set("model", door.model);
-          if (door.serie) params.set("serie", door.serie);
-          inquiryLink.href = `page-contact.html?${params.toString()}`;
-        }
-      };
-
-      const initDoorDetail = async () => {
-        const doorId = getDoorParam("id");
-        if (!doorId) {
-          document.getElementById("doorNotFound").classList.remove("d-none");
-          return;
-        }
-
-        try {
-          const embeddedDoors = getEmbeddedJson("doorsData");
-          const doorsData = embeddedDoors
-            ? embeddedDoors
-            : await fetchJsonWithFallback(["doors.json", "./doors.json", "api/doors.json"]);
-          const doors = doorsData.map(normalizeDoor).filter((door) => door.id);
-          const door = doors.find((item) => item.id === doorId);
-          if (!door) {
-            document.getElementById("doorNotFound").classList.remove("d-none");
-            return;
-          }
-          renderDoor(door);
-        } catch (error) {
-          console.error("Failed to load door details", error);
-          document.getElementById("doorNotFound").classList.remove("d-none");
-        }
-      };
-
-      initDoorDetail();
-    </script>
-    <!-- End JavaScripts-->
-  </body>
+  <footer class="footer footer--rich">
+    <div class="wrap">
+      <div class="footer-rich__grid">
+        <div class="footer-rich__brand">
+          <a class="logo logo--footer" href="index.html"><img src="assets/images/logo.png" alt="ДИДАЕМ"></a>
+          <p>Доставка и монтаж на врати и ламиниран паркет. Вътрешни и външни ремонти в Пазарджик.</p>
+          <a class="footer-rich__phone" href="tel:+359895962377">
+            <span>Обадете се</span>
+            <strong>089 596 2377</strong>
+          </a>
+        </div>
+        <div class="footer-rich__links">
+          <div>
+            <h3>Навигация</h3>
+            <a href="index.html">Начало</a>
+            <a href="catalog-blind-doors.html">Каталог врати</a>
+            <a href="page-laminate.html">Паркет</a>
+            <a href="page-repairs.html">Ремонти</a>
+            <a href="page-about.html">За нас</a>
+          </div>
+          <div>
+            <h3>Каталог</h3>
+            <a href="catalog-blind-doors.html?production=bulgarian">Български врати</a>
+            <a href="catalog-blind-doors.html?production=turkish">Турски врати</a>
+            <a href="catalog-blind-doors.html?production=china">Китайски врати</a>
+            <a href="catalog-blind-doors.html?category=bath">За баня</a>
+            <a href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a>
+          </div>
+          <div>
+            <h3>Контакт</h3>
+            <a href="tel:+359895962377">+359 89 596 2377</a>
+            <a href="mailto:diadem@abv.bg">diadem@abv.bg</a>
+            <p>ул. „Генерал Гурко“ 26<br>Пазарджик</p>
+            <p>Пон–Пет 09:00–18:00 · Съб 09:00–13:30</p>
+            <a class="footer-rich__fb" href="https://www.facebook.com/profile.php?id=100057073434895" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.5 8.25h1.75V5.4A18.3 18.3 0 0 0 13.7 5.25c-2.35 0-3.95 1.43-3.95 4.06v1.94H7.5v3.15h2.25V21h3.2v-6.6h2.55l.5-3.15h-3.05V9.55c0-.91.25-1.3 1.3-1.3Z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-rich__bar">
+        <span>© <span data-year></span> ДИДАЕМ · Пазарджик</span>
+        <a href="page-contact.html">Запитване</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/seo.js?v=1"></script>
+  <script src="assets/js/site.js?v=4"></script>
+  <script src="assets/js/door.js?v=9"></script>
+</body>
 </html>

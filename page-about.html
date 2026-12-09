@@ -1,278 +1,313 @@
 <!DOCTYPE html>
-<!--
-Template name: Interior
-Template author: FreeBootstrap.net
-Author website: https://freebootstrap.net/
-License: https://freebootstrap.net/license
--->
 <html lang="bg">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>За нас | ДИДАЕМ</title>
-
-    <!-- ======= Favico =======-->
-    <link rel="icon" href="favico.ico">
-    <!-- End Fav Ico-->
-
-    <!-- ======= Custom/Google Font =======-->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
-    <!-- End Google Font-->
-
-    <!-- ======= Styles =======-->
-    <link href="assets/vendors/bootstrap/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendors/bootstrap-icons/font/bootstrap-icons.min.css" rel="stylesheet">
-    <link href="assets/vendors/glightbox/glightbox.min.css" rel="stylesheet">
-    <link href="assets/vendors/swiper/swiper-bundle.min.css" rel="stylesheet">
-    <link href="assets/vendors/aos/aos.css" rel="stylesheet">
-    <!-- End Styles-->
-
-    <!-- ======= Theme Style =======-->
-    <link href="assets/css/onepage.css" rel="stylesheet">
-    <!-- End Theme Style-->
-  </head>
-  <body class="catalog-page">
-    <!-- ======= Site Wrap =======-->
-    <div class="site-wrap">
-      <!-- ======= Header =======-->
-      <header class="fbs__net-navbar navbar navbar-expand-lg bg-white shadow-sm" aria-label="freebootstrap.net navbar">
-        <div class="container d-flex align-items-center justify-content-between">
-          <!-- Start Logo-->
-          <a class="navbar-brand w-auto" href="index.html">
-            <!-- logo dark--><img class="logo dark img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-            <!-- logo light--><img class="logo light img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-          </a>
-          <!-- End Logo-->
-
-          <!-- Start offcanvas-->
-          <div class="offcanvas offcanvas-start w-75" id="fbs__net-navbars" tabindex="-1" aria-labelledby="fbs__net-navbarsLabel">
-            <div class="offcanvas-header">
-              <div class="offcanvas-header-logo">
-                <a class="logo-link" id="fbs__net-navbarsLabel" href="index.html">
-                  <!-- logo dark--><img class="logo dark img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-                  <!-- logo light--><img class="logo light img-fluid" src="assets/images/logo.png" alt="ДИДАЕМ">
-                </a>
-              </div>
-              <button class="btn-close btn-close-black" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-            </div>
-
-            <div class="offcanvas-body align-items-lg-center">
-              <ul class="navbar-nav nav ms-auto pe-lg-3 mb-2 mb-lg-0">
-                <li class="nav-item"><a class="nav-link" href="index.html#home">НАЧАЛО</a></li>
-                <li class="nav-item dropdown">
-                  <a class="nav-link dropdown-toggle" href="#" id="doorsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">ВРАТИ</a>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html">Всички врати</a></li>
-                    <li><hr class="dropdown-divider"></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=bulgarian">Български</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=china">Китайски</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?production=turkish">Турски</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=bath">За баня</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a></li>
-                    <li><a class="dropdown-item" href="catalog-blind-doors.html?category=service">Сервизни</a></li>
-                  </ul>
-                </li>
-                <li class="nav-item"><a class="nav-link" href="index.html#laminate">ЛАМИНИРАН ПАРКЕТ</a></li>
-                <li class="nav-item"><a class="nav-link active" aria-current="page" href="page-about.html">За нас</a></li>
-                <li class="nav-item"><a class="nav-link" href="page-contact.html">Контакт</a></li>
-              </ul>
-            </div>
-
-            <button class="fbs__net-navbar-toggler justify-content-center align-items-center ms-auto" data-bs-toggle="offcanvas" data-bs-target="#fbs__net-navbars" aria-controls="fbs__net-navbars" aria-label="Toggle navigation" aria-expanded="false">
-              <svg class="fbs__net-icon-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <line x1="21" x2="3" y1="6" y2="6"></line>
-                <line x1="15" x2="3" y1="12" y2="12"></line>
-                <line x1="17" x2="3" y1="18" y2="18"></line>
-              </svg>
-              <svg class="fbs__net-icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M18 6 6 18"></path>
-                <path d="m6 6 12 12"></path>
-              </svg>
-            </button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>За нас — ДИДАЕМ Пазарджик | врати, паркет и ремонти</title>
+  <meta name="description" content="ДИДАЕМ Пазарджик: два магазина на ул. Генерал Гурко. Врати, ламиниран паркет и ремонти с оглед, доставка и монтаж.">
+  <meta name="keywords" content="ДИДАЕМ Пазарджик, магазин врати Пазарджик, паркет Пазарджик, ремонти Пазарджик, Генерал Гурко">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://didaem.com/page-about.html">
+  <meta property="og:locale" content="bg_BG">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ДИДАЕМ">
+  <meta property="og:title" content="За нас — ДИДАЕМ Пазарджик | врати, паркет и ремонти">
+  <meta property="og:description" content="Два магазина на ул. Генерал Гурко — врати, паркет и ремонти с оглед, доставка и монтаж.">
+  <meta property="og:url" content="https://didaem.com/page-about.html">
+  <meta property="og:image" content="https://didaem.com/assets/images/about/shop-gurko-28.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="За нас — ДИДАЕМ Пазарджик">
+  <meta name="twitter:description" content="Два магазина на ул. Генерал Гурко — врати, паркет и ремонти.">
+  <meta name="twitter:image" content="https://didaem.com/assets/images/about/shop-gurko-28.jpg">
+  <link rel="icon" href="favico.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="assets/css/didaem.css?v=42" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "За нас — ДИДАЕМ Пазарджик",
+    "url": "https://didaem.com/page-about.html",
+    "mainEntity": { "@id": "https://didaem.com/#business" }
+  }
+  </script>
+</head>
+<body data-page="about" class="is-now">
+  <header class="site-header site-header--now">
+    <div class="wrap header__inner">
+      <a class="logo" href="index.html"><img src="assets/images/logo.png" alt="ДИДАЕМ"></a>
+      <button class="menu-btn" type="button" aria-label="Меню" aria-expanded="false" aria-controls="siteNav"><span></span></button>
+            <nav class="site-nav" id="siteNav">
+        <div class="nav-drop">
+          <a class="nav-drop__main" href="catalog-blind-doors.html" data-nav="doors">Врати</a>
+          <button class="nav-drop__btn" type="button" aria-label="Подкатегории врати" aria-expanded="false"></button>
+          <div class="nav-drop__menu">
+            <a href="catalog-blind-doors.html">Всички врати</a>
+            <a href="catalog-blind-doors.html?production=bulgarian">Български</a>
+            <a href="catalog-blind-doors.html?production=turkish">Турски</a>
+            <a href="catalog-blind-doors.html?production=china">Китайски</a>
+            <a href="catalog-blind-doors.html?category=bath">За баня</a>
+            <a href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a>
+            <a href="catalog-blind-doors.html?category=service">Сервизни</a>
           </div>
         </div>
-      </header>
-      <!-- End Header-->
-
-      <!-- ======= Main =======-->
-      <main>
-        <section class="section page-title">
-          <div class="container">
-            <div class="row align-items-center g-4">
-              <div class="col-lg-8">
-                <span class="text-primary fw-bold">ДИДАЕМ КОРЕКТ</span>
-                <h1 class="fw-bold mb-3">За нас</h1>
-                <p class="mb-0">Блиндирани и интериорни врати, ламиниран паркет и вътрешни ремонти.</p>
-              </div>
-              <div class="col-lg-4 text-lg-end">
-                <a class="btn btn-outline-primary rounded-pill px-4" href="index.html">Начало</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section about">
-          <div class="container">
-            <div class="row align-items-start g-5">
-              <div class="col-lg-6">
-                <div class="row g-4">
-                  <div class="col-12">
-                    <img class="img-fluid rounded-4 shadow-sm" src="assets/images/about/about.jpg" alt="ДИДАЕМ КОРЕКТ">
-                  </div>
-                </div>
-              </div>
-              <div class="col-lg-6">
-                <h2 class="fw-bold mb-3">ДИДАЕМ КОРЕКТ</h2>
-                <p class="text-uppercase fw-semibold mb-3">БЛИНДИРАНИ и ИНТЕРИОРНИ ВРАТИ<br>ЛАМИНИРАН ПАРКЕТ</p>
-                <p>При нас стилът среща сигурността. Магазин ДИДАЕМ ви помага да изберете правилните решения за вашия дом с индивидуално внимание и професионално мнение.</p>
-                <p>Вашето желание и усет, комбинирани с нашата експертиза, водят до правилен избор и доволни клиенти.</p>
-
-                <div class="mt-4 p-4 bg-white rounded-4 shadow-sm">
-                  <h3 class="fs-5 fw-bold mb-3">Огромен избор от врати</h3>
-                  <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Входни врати</span></li>
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Интериорни врати</span></li>
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Алуминиеви врати за баня</span></li>
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Стъклени врати</span></li>
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Пожароустойчиви врати</span></li>
-                    <li class="d-flex align-items-start gap-3"><i class="bi bi-check-circle-fill text-primary"></i><span>Врати за сервизни помещения</span></li>
-                  </ul>
-                </div>
-
-                <p class="mt-4">За ламиниран паркет предлагаме висок клас на износване, качество и богата цветова гама – немско, френско, турско и руско производство.</p>
-                <p>Част от услугите ни са оглед (безплатен за гр. Пазарджик), доставка и монтаж.</p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="section pt-0">
-          <div class="container">
-            <div class="row mb-4">
-              <div class="col-lg-8">
-                <h2 class="fw-bold mb-2">Защо да изберете нас</h2>
-                <p class="mb-0">Професионализъм, коректност и внимание към детайла.</p>
-              </div>
-            </div>
-            <div class="row g-4">
-              <div class="col-md-6 col-lg-4">
-                <div class="p-4 bg-white rounded-4 shadow-sm h-100">
-                  <div class="d-flex align-items-center gap-3 mb-3">
-                    <i class="bi bi-award fs-3 text-primary"></i>
-                    <h3 class="fs-5 fw-bold mb-0">Експертно мнение</h3>
-                  </div>
-                  <p class="mb-0">Помагаме да направите най-добрия избор за вашия дом.</p>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-4 bg-white rounded-4 shadow-sm h-100">
-                  <div class="d-flex align-items-center gap-3 mb-3">
-                    <i class="bi bi-palette fs-3 text-primary"></i>
-                    <h3 class="fs-5 fw-bold mb-0">Богата гама</h3>
-                  </div>
-                  <p class="mb-0">Достъпни цени, разнообразие от модели, цветове и решения.</p>
-                </div>
-              </div>
-              <div class="col-md-6 col-lg-4">
-                <div class="p-4 bg-white rounded-4 shadow-sm h-100">
-                  <div class="d-flex align-items-center gap-3 mb-3">
-                    <i class="bi bi-tools fs-3 text-primary"></i>
-                    <h3 class="fs-5 fw-bold mb-0">Оглед, доставка, монтаж</h3>
-                  </div>
-                  <p class="mb-0">Пълен пакет услуги с отзивчив екип и отлично обслужване.</p>
-                </div>
-              </div>
-            </div>
-            <div class="row align-items-center g-4 mt-4">
-              <div class="col-lg-8">
-                <h3 class="fw-bold mb-2">Посетете ни в Пазарджик</h3>
-                <p class="mb-0">ул. „Генерал Гурко“ 26, гр. Пазарджик — ще ви помогнем да изберете най‑подходящите модели.</p>
-              </div>
-              <div class="col-lg-4 text-lg-end">
-                <a class="btn btn-primary rounded-pill px-4" href="page-contact.html">Контакт</a>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <!-- ======= Footer =======-->
-        <footer class="footer pt-5 pb-5">
-          <div class="container">
-            <div class="row justify-content-between mb-5 g-xl-5">
-              <div class="col-md-4 mb-5 mb-lg-0">
-                <h3 class="mb-3 fw-bold">За нас</h3>
-                <p class="mb-4">Магазин ДИДАЕМ предлага блиндирани и интериорни врати, ламиниран паркет и решения за вътрешни ремонти.</p>
-                <div class="d-flex gap-2 flex-row social"><a class="d-flex justify-content-center align-items-center" href="https://www.facebook.com/profile.php?id=100057073434895"><i class="bi bi-facebook"> </i></a></div>
-              </div>
-              <div class="col-md-7">
-                <div class="row g-2">
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
-                    <h3 class="mb-3 fw-bold">Информация</h3>
-                    <ul class="list-unstyled">
-                      <li><a href="index.html#home">Начало</a></li>
-                      <li><a href="index.html#categories">Категории</a></li>
-                      <li><a href="index.html#doors">Врати</a></li>
-                      <li><a href="index.html#laminate">Ламиниран паркет</a></li>
-                      <li><a href="page-contact.html">Контакт</a></li>
-                    </ul>
-                  </div>
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0">
-                    <h3 class="mb-3 fw-bold">Каталог</h3>
-                    <ul class="list-unstyled">
-                      <li><a href="index.html#door-t901">Елеганс/Т-901</a></li>
-                      <li><a href="index.html#door-t902">Елеганс/Т-902</a></li>
-                      <li><a href="index.html#door-t909">Елеганс/Т-909</a></li>
-                      <li><a href="index.html#door-t686">Класик/Т-686</a></li>
-                      <li><a href="index.html#door-infinity">Classic Style/Портална Infinity DK-00-стъкло</a></li>
-                    </ul>
-                  </div>
-                  <div class="col-md-6 col-lg-4 mb-4 mb-lg-0 quick-contact">
-                    <h3 class="mb-3 fw-bold">Контакт</h3>
-                    <a class="d-flex mb-3" href="mailto:diadem@abv.bg"><i class="bi bi-envelope-fill me-3"></i><span>diadem@abv.bg</span></a><a class="d-flex mb-3" href="https://www.facebook.com/profile.php?id=100057073434895"><i class="bi bi-facebook me-3"></i><span>Facebook</span></a>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="row credits pt-3">
-              <div class="col-xl-8 text-center text-xl-start mb-3 mb-xl-0">
-                <!--
-                Note:
-                =>>> Please keep all the footer links intact. <<<=
-                =>>> You can only remove the links if you buy the pro version. <<<=
-                =>>> Buy the pro version, which includes a functional PHP/AJAX contact form and many additional features.: https://freebootstrap.net/template/interior-premium-free-bootstrap-template-for-modern-architecture-interior/ <<<=
-                -->
-                &copy;
-                <span id="year"></span> ДИДАЕМ.
-                 Всички права запазени. Дизайн: <a href="https://freebootstrap.net">FreeBootstrap.net</a>
-              </div>
-              <div class="col-xl-4 justify-content-start justify-content-xl-end quick-links d-flex flex-column flex-xl-row text-center text-xl-start gap-3"><a href="#">Общи условия</a><a href="#">Политика за поверителност</a></div>
-            </div>
-          </div>
-        </footer>
-        <!-- End Footer-->
-      </main>
+        <a href="page-laminate.html" data-nav="laminate">Паркет</a>
+        <a href="page-repairs.html" data-nav="repairs">Ремонти</a>
+        <a href="page-about.html" data-nav="about">За нас</a>
+        <a href="page-contact.html" data-nav="contact">Контакт</a>
+        <a class="nav-cta" href="tel:+359895962377">089 596 2377</a>
+      </nav>
     </div>
+  </header>
 
-    <!-- ======= Back to Top =======-->
-    <button id="back-to-top"><i class="bi bi-arrow-up-short"></i></button>
-    <!-- End Back to top-->
+  <main>
+    <section class="park-hero about-hero">
+      <div class="park-hero__media" aria-hidden="true">
+        <img src="assets/images/about/shop-gurko-28.jpg" alt="Магазин ДИДАЕМ на ул. Генерал Гурко 28–30 Пазарджик">
+      </div>
+      <div class="wrap park-hero__copy">
+        <p class="now-label">ДИДАЕМ · Пазарджик</p>
+        <h1>ДИДАЕМ Пазарджик — врати, паркет, ремонти</h1>
+        <p>Два магазина на ул. „Генерал Гурко“ 26 и 28–30. Оглед, доставка и монтаж с коректно мнение за вашия дом.</p>
+        <div class="park-hero__cta">
+          <a class="btn btn--dark" href="page-contact.html">Свържете се</a>
+          <a class="btn btn--frost" href="tel:+359895962377">089 596 2377</a>
+        </div>
+      </div>
+    </section>
 
-    <!-- ======= Javascripts =======-->
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendors/gsap/gsap.min.js"></script>
-    <script src="assets/vendors/imagesloaded/imagesloaded.pkgd.min.js"></script>
-    <script src="assets/vendors/isotope/isotope.pkgd.min.js"></script>
-    <script src="assets/vendors/glightbox/glightbox.min.js"></script>
-    <script src="assets/vendors/swiper/swiper-bundle.min.js"></script>
-    <script src="assets/vendors/aos/aos.js"></script>
-    <script src="assets/vendors/purecounter/purecounter.js"></script>
-    <script src="assets/js/custom.js"></script>
-    <script>
-      const yearEl = document.getElementById("year");
-      if (yearEl) yearEl.textContent = new Date().getFullYear();
-    </script>
-    <!-- End JavaScripts-->
-  </body>
+    <section class="park-sec">
+      <div class="wrap about-story">
+        <div class="about-story__copy">
+          <p class="now-label">Кои сме</p>
+          <h2>Вашият усет. Нашата експертиза.</h2>
+          <p>В магазините на ДИДАЕМ комбинираме вашия вкус с професионален съвет — за входни и интериорни врати, ламиниран паркет и ремонти.</p>
+          <p>Целта е проста: правилен избор без излишни обиколки, с доставка и монтаж в Пазарджик.</p>
+          <div class="about-facts">
+            <div>
+              <strong>Два магазина</strong>
+              <span>ул. „Генерал Гурко“ 26 и 28–30</span>
+            </div>
+            <div>
+              <strong>Работно време</strong>
+              <span>Пон–Пет 09–18 · Съб 09–13:30</span>
+            </div>
+            <div>
+              <strong>Оглед</strong>
+              <span>Безплатен за гр. Пазарджик</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-story__media">
+          <img src="assets/images/about/shop-gurko-28.jpg" alt="Магазин ДИДАЕМ на ул. Генерал Гурко 28–30">
+        </div>
+      </div>
+    </section>
+
+    <section class="park-sec park-sec--soft">
+      <div class="wrap">
+        <div class="park-sec__head">
+          <p class="now-label">Локации</p>
+          <h2>Два магазина в Пазарджик</h2>
+          <p>Минете през всеки от обектите — ще ви покажем моделите на живо.</p>
+        </div>
+        <div class="about-shops">
+          <article>
+            <img src="assets/images/about/shop-gurko-28.jpg" alt="ДИДАЕМ — ул. Генерал Гурко 28–30">
+            <div>
+              <p class="now-label">Магазин 1</p>
+              <h3>ул. „Генерал Гурко“ 28–30</h3>
+              <p>Врати, блиндирани и интериорни модели, ламиниран паркет — оглед, доставка и монтаж.</p>
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB+%D0%93%D1%83%D1%80%D0%BA%D0%BE+28-30+%D0%9F%D0%B0%D0%B7%D0%B0%D1%80%D0%B4%D0%B6%D0%B8%D0%BA" target="_blank" rel="noopener">Отвори в картата</a>
+            </div>
+          </article>
+          <article>
+            <img src="assets/images/about/about.jpg" alt="ДИДАЕМ — ул. Генерал Гурко 26">
+            <div>
+              <p class="now-label">Магазин 2</p>
+              <h3>ул. „Генерал Гурко“ 26</h3>
+              <p>Врати, ламиниран паркет и вътрешни ремонти — консултация на място.</p>
+              <a class="text-link" href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB+%D0%93%D1%83%D1%80%D0%BA%D0%BE+26+%D0%9F%D0%B0%D0%B7%D0%B0%D1%80%D0%B4%D0%B6%D0%B8%D0%BA" target="_blank" rel="noopener">Отвори в картата</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="park-sec park-sec--soft">
+      <div class="wrap">
+        <div class="park-sec__head">
+          <p class="now-label">Какво правим</p>
+          <h2>Три посоки — един екип</h2>
+          <p>Врати, паркет и ремонти под един покрив, за да не търсите отделни изпълнители.</p>
+        </div>
+        <div class="about-offer">
+          <a href="catalog-blind-doors.html">
+            <img src="assets/images/interior__project-img-1-min.jpg" alt="Каталог врати">
+            <div>
+              <strong>Врати</strong>
+              <span>Блиндирани, интериорни, за баня, пожароустойчиви и сервизни</span>
+            </div>
+          </a>
+          <a href="page-laminate.html">
+            <img src="assets/images/parquet/parquet-light-oak.jpg" alt="Ламиниран паркет">
+            <div>
+              <strong>Паркет</strong>
+              <span>Много видове ламинат с доставка и монтаж</span>
+            </div>
+          </a>
+          <a href="page-repairs.html">
+            <img src="assets/images/repairs/repair-facade.jpg" alt="Ремонти">
+            <div>
+              <strong>Ремонти</strong>
+              <span>Вътрешни, външни, плочки и фасади</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="park-sec">
+      <div class="wrap">
+        <div class="park-sec__head">
+          <p class="now-label">Защо ДИДАЕМ</p>
+          <h2>Коректност, която се усеща в детайла</h2>
+        </div>
+        <div class="about-why">
+          <article>
+            <span class="door-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4L7.5 16.7l.9-5L4.8 8.2l5-.7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Експертно мнение</h3>
+            <p>Казваме ясно кое пасва на помещението, бюджета и начина ви на живот.</p>
+          </article>
+          <article>
+            <span class="door-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4.5 8.5 12 4.5l7.5 4v8L12 20.5l-7.5-4v-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M4.5 8.5 12 12.5l7.5-4M12 12.5V20.5" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <h3>Богата гама</h3>
+            <p>Модели и цветове за вход и интериор — от практични до премиум решения.</p>
+          </article>
+          <article>
+            <span class="door-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M3 14.5 12 8l9 6.5M5.5 13v6.5h13V13" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.5 19.5v-4h5v4" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Оглед и монтаж</h3>
+            <p>Пълен пакет: оглед, доставка и монтаж с отзивчив екип до край.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="park-sec park-sec--soft">
+      <div class="wrap">
+        <div class="park-sec__head">
+          <p class="now-label">Врати по предназначение</p>
+          <h2>Решения за всяка зона в дома</h2>
+        </div>
+        <div class="about-chips">
+          <a href="catalog-blind-doors.html">Входни врати</a>
+          <a href="catalog-blind-doors.html">Интериорни врати</a>
+          <a href="catalog-blind-doors.html?category=bath">За баня</a>
+          <a href="catalog-blind-doors.html?category=fire">Пожароустойчиви</a>
+          <a href="catalog-blind-doors.html?category=service">Сервизни</a>
+          <a href="catalog-blind-doors.html?production=bulgarian">Български</a>
+          <a href="catalog-blind-doors.html?production=turkish">Турски</a>
+          <a href="catalog-blind-doors.html?production=china">Китайски</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="park-promise">
+      <div class="wrap park-promise__inner">
+        <div>
+          <p class="now-label">Магазини</p>
+          <h2>Посетете ни в Пазарджик</h2>
+          <p>Два обекта на ул. „Генерал Гурко“ — ще ви покажем моделите на живо и ще уточним размери, цвят и монтаж.</p>
+        </div>
+        <ul>
+          <li>
+            <strong>Адреси</strong>
+            <span>Гурко 26 и Гурко 28–30</span>
+          </li>
+          <li>
+            <strong>Час</strong>
+            <span>Пон–Пет 09–18 · Съб 09–13:30</span>
+          </li>
+          <li>
+            <strong>Телефон</strong>
+            <span>089 596 2377</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="park-cta">
+      <div class="wrap park-cta__inner">
+        <div>
+          <p class="now-label">Готови ли сте</p>
+          <h2>Кажете ни какво търсите — ще предложим следващата стъпка</h2>
+          <p>Врата, паркет или ремонт. Пишете ни или ни се обадете.</p>
+        </div>
+        <div class="park-cta__actions">
+          <a class="btn btn--dark" href="page-contact.html">Запитване</a>
+          <a class="btn btn--line" href="tel:+359895962377">Обади се</a>
+          <a class="btn btn--line" href="catalog-blind-doors.html">Каталог врати</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer footer--rich">
+    <div class="wrap">
+      <div class="footer-rich__grid">
+        <div class="footer-rich__brand">
+          <a class="logo logo--footer" href="index.html"><img src="assets/images/logo.png" alt="ДИДАЕМ"></a>
+          <p>Доставка и монтаж на врати и ламиниран паркет. Вътрешни и външни ремонти в Пазарджик.</p>
+          <a class="footer-rich__phone" href="tel:+359895962377">
+            <span>Обадете се</span>
+            <strong>089 596 2377</strong>
+          </a>
+        </div>
+        <div class="footer-rich__links">
+          <div>
+            <h3>Навигация</h3>
+            <a href="index.html">Начало</a>
+            <a href="catalog-blind-doors.html">Каталог врати</a>
+            <a href="page-laminate.html">Паркет</a>
+            <a href="page-repairs.html">Ремонти</a>
+            <a href="page-about.html">За нас</a>
+          </div>
+          <div>
+            <h3>Каталог</h3>
+            <a href="catalog-blind-doors.html?production=bulgarian">Български врати</a>
+            <a href="catalog-blind-doors.html?production=turkish">Турски врати</a>
+            <a href="catalog-blind-doors.html?production=china">Китайски врати</a>
+            <a href="page-laminate.html">Ламиниран паркет</a>
+            <a href="page-repairs.html">Ремонти</a>
+          </div>
+          <div>
+            <h3>Контакт</h3>
+            <a href="tel:+359895962377">+359 89 596 2377</a>
+            <a href="mailto:diadem@abv.bg">diadem@abv.bg</a>
+            <p>ул. „Генерал Гурко“ 26 и 28–30<br>Пазарджик</p>
+            <p>Пон–Пет 09:00–18:00 · Съб 09:00–13:30</p>
+            <a class="footer-rich__fb" href="https://www.facebook.com/profile.php?id=100057073434895" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M14.5 8.25h1.75V5.4A18.3 18.3 0 0 0 13.7 5.25c-2.35 0-3.95 1.43-3.95 4.06v1.94H7.5v3.15h2.25V21h3.2v-6.6h2.55l.5-3.15h-3.05V9.55c0-.91.25-1.3 1.3-1.3Z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-rich__bar">
+        <span>© <span data-year></span> ДИДАЕМ · Пазарджик</span>
+        <a href="page-contact.html">Запитване</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/seo.js?v=1"></script>
+  <script src="assets/js/site.js?v=4"></script>
+</body>
 </html>

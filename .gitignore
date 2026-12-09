@@ -1,0 +1,8 @@
+.DS_Store
+.npm-cache/
+.vscode/
+node_modules/
+assets/images/doors/_original_square/
+*.log
+.env
+.env.*

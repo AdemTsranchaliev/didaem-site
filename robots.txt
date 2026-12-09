@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Disallow: /assets/vendors/
+Disallow: /.npm-cache/
+Disallow: /.vscode/
+
+Sitemap: https://didaem.com/sitemap.xml
