@@ -378,7 +378,7 @@ const renderProducts = () => {
   const pageItems = state.filteredDoors.slice(start, start + state.perPage);
   grid.innerHTML = pageItems.map((door) => {
     const detailUrl = `page-door-detail.html?id=${encodeURIComponent(door.id)}`;
-    const imageUrl = `assets/images/doors/${door.id}.png?v=2`;
+    const imageUrl = `assets/images/doors/${door.id}.png?v=3`;
     return `<a class="product" href="${detailUrl}">
       <div class="product__media"><img src="${esc(imageUrl)}" alt="${esc(door.serie)} ${esc(door.model)}${door.color ? ` — ${esc(door.color)}` : ""} | врата Пазарджик" loading="lazy"></div>
       <div class="product__body">

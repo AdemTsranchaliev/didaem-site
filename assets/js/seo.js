@@ -217,6 +217,7 @@
   const productionLabel = (value) => {
     if (value === "turkish") return "Турски";
     if (value === "china") return "Китайски";
+    if (value === "bulgarian") return "Български";
     return "";
   };
 
@@ -320,7 +321,7 @@
       const production = params.get("production") || "";
       const serie = params.get("serie") || "";
       const category = params.get("category") || "";
-      const thin = production === "bulgarian" || ["bath", "fire", "service"].includes(category);
+      const thin = ["bath", "fire", "service"].includes(category);
       const noResults = typeof resultCount === "number" && resultCount === 0;
       if (thin || noResults) {
         ensureMeta("name", "robots", NOINDEX);
@@ -328,7 +329,7 @@
         return;
       }
       ensureMeta("name", "robots", INDEX);
-      if (!serie && production !== "turkish" && production !== "china") {
+      if (!serie && production !== "turkish" && production !== "china" && production !== "bulgarian") {
         document.title = initialTitle;
         ensureMeta("name", "description", initialDescription);
         ensureLink("canonical", absoluteUrl("catalog-blind-doors.html"));
@@ -342,7 +343,7 @@
       ensureMeta("name", "description", description);
       const query = new URLSearchParams();
       if (serie) query.set("serie", serie);
-      if (production === "turkish" || production === "china") query.set("production", production);
+      if (production === "turkish" || production === "china" || production === "bulgarian") query.set("production", production);
       window.DIDAEM_SEO.setSocial({
         title,
         description,
