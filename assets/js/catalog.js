@@ -228,6 +228,7 @@ const syncUrl = () => {
   const query = params.toString();
   const next = query ? `${window.location.pathname}?${query}` : window.location.pathname;
   window.history.replaceState({}, "", next);
+  window.DIDAEM_SEO?.syncCatalogQuery?.(state.filteredDoors.length);
 };
 
 const activeFilterCount = () => {
@@ -368,6 +369,8 @@ const renderProducts = () => {
 
   if (!total) {
     grid.innerHTML = `<p class="empty">Няма намерени врати за тези филтри. <button type="button" class="text-link" data-clear="all">Изчисти филтрите</button></p>`;
+    document.getElementById("seo-catalog-items")?.remove();
+    window.DIDAEM_SEO?.syncCatalogQuery?.(0);
     return;
   }
 
@@ -385,6 +388,7 @@ const renderProducts = () => {
       </div>
     </a>`;
   }).join("");
+  window.DIDAEM_SEO?.setCatalogItems?.(pageItems, total, start);
 };
 
 const renderPagination = () => {

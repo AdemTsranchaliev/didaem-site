@@ -222,6 +222,8 @@ const showMissing = () => {
   const missing = document.getElementById("doorMissing");
   if (missing) missing.hidden = false;
   document.getElementById("doorLayout")?.setAttribute("hidden", "");
+  document.title = "Вратата не е намерена | ДИДАЕМ";
+  document.querySelector('meta[name="robots"]')?.setAttribute("content", "noindex, follow");
 };
 
 const catalogSerieUrl = (serie) => {
@@ -394,7 +396,10 @@ const renderDoor = (door, seriesData = []) => {
 
   document.title = seoTitle;
   const meta = document.querySelector('meta[name="description"]');
-  if (meta) meta.content = seoDescription;
+  if (meta) {
+    const clean = seoDescription.replace(/\s+/g, " ").trim();
+    meta.content = clean.length > 158 ? `${clean.slice(0, 157).replace(/\s+\S*$/, "")}…` : clean;
+  }
 
   if (window.DIDAEM_SEO?.setProductSchema) {
     window.DIDAEM_SEO.setProductSchema({

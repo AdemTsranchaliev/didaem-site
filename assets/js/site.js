@@ -5,18 +5,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const menuBtn = document.querySelector(".menu-btn");
   const nav = document.querySelector(".site-nav");
+  const setMenu = (open) => {
+    if (!menuBtn || !nav) return;
+    nav.classList.toggle("is-open", open);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    document.body.classList.toggle("nav-open", open);
+  };
+
   if (menuBtn && nav) {
     menuBtn.addEventListener("click", () => {
-      const open = nav.classList.toggle("is-open");
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      setMenu(!nav.classList.contains("is-open"));
     });
     nav.querySelectorAll("a").forEach((link) => {
       link.addEventListener("click", () => {
-        nav.classList.remove("is-open");
-        menuBtn.setAttribute("aria-expanded", "false");
+        window.setTimeout(() => setMenu(false), 0);
       });
     });
   }
+
+  window.addEventListener("resize", () => {
+    if (window.matchMedia("(min-width: 761px)").matches) setMenu(false);
+  });
 
   document.querySelectorAll(".nav-drop").forEach((drop) => {
     const button = drop.querySelector(".nav-drop__btn");
@@ -37,12 +46,22 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  document.addEventListener("click", (event) => {
-    if (event.target.closest(".nav-drop")) return;
+  const closeDrops = () => {
     document.querySelectorAll(".nav-drop.is-open").forEach((drop) => {
       drop.classList.remove("is-open");
       drop.querySelector(".nav-drop__btn")?.setAttribute("aria-expanded", "false");
     });
+  };
+
+  document.addEventListener("click", (event) => {
+    if (event.target.closest(".nav-drop")) return;
+    closeDrops();
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    closeDrops();
+    setMenu(false);
   });
 
   const heroImage = document.querySelector("[data-hero-image]");

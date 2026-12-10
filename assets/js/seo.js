@@ -59,22 +59,38 @@
     priceRange: "$$",
     currenciesAccepted: "BGN",
     paymentAccepted: "Cash, Card",
-    address: [
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "ул. Генерал Гурко 26",
+      addressLocality: "Пазарджик",
+      postalCode: "4400",
+      addressRegion: "Пазарджик",
+      addressCountry: "BG"
+    },
+    location: [
       {
-        "@type": "PostalAddress",
-        streetAddress: "ул. Генерал Гурко 26",
-        addressLocality: "Пазарджик",
-        postalCode: "4400",
-        addressRegion: "Пазарджик",
-        addressCountry: "BG"
+        "@type": "Place",
+        name: "ДИДАЕМ — ул. Генерал Гурко 26",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "ул. Генерал Гурко 26",
+          addressLocality: "Пазарджик",
+          postalCode: "4400",
+          addressRegion: "Пазарджик",
+          addressCountry: "BG"
+        }
       },
       {
-        "@type": "PostalAddress",
-        streetAddress: "ул. Генерал Гурко 28–30",
-        addressLocality: "Пазарджик",
-        postalCode: "4400",
-        addressRegion: "Пазарджик",
-        addressCountry: "BG"
+        "@type": "Place",
+        name: "ДИДАЕМ — ул. Генерал Гурко 28–30",
+        address: {
+          "@type": "PostalAddress",
+          streetAddress: "ул. Генерал Гурко 28–30",
+          addressLocality: "Пазарджик",
+          postalCode: "4400",
+          addressRegion: "Пазарджик",
+          addressCountry: "BG"
+        }
       }
     ],
     geo: {
@@ -193,6 +209,17 @@
     }))
   });
 
+  const INDEX = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
+  const NOINDEX = "noindex, follow";
+  const initialTitle = document.title;
+  const initialDescription = document.querySelector('meta[name="description"]')?.getAttribute("content") || "";
+
+  const productionLabel = (value) => {
+    if (value === "turkish") return "Турски";
+    if (value === "china") return "Китайски";
+    return "";
+  };
+
   window.DIDAEM_SEO = {
     ORIGIN,
     LOGO,
@@ -227,27 +254,33 @@
         door.lead ||
         `${title}${door.color ? ` — цвят ${door.color}` : ""}. Врата с доставка и монтаж в Пазарджик от ДИДАЕМ.`;
 
-      upsertJsonLd("seo-product", {
+      const product = {
         "@context": "https://schema.org",
         "@type": "Product",
         name: title,
         description,
         sku: door.id,
+        url,
         image: [image],
         brand: { "@type": "Brand", name: "ДИДАЕМ" },
         color: door.color || undefined,
         category: "Врати",
         material: door.serie || undefined,
-        offers: {
+        areaServed: { "@type": "City", name: "Пазарджик" }
+      };
+      const price = Number(String(door.price || "").replace(/[^\d.]/g, ""));
+      if (door.showPrice && price > 0) {
+        product.offers = {
           "@type": "Offer",
           url,
           priceCurrency: "BGN",
+          price: price.toFixed(2),
           availability: "https://schema.org/InStock",
           itemCondition: "https://schema.org/NewCondition",
           seller: { "@id": `${ORIGIN}/#business` }
-        },
-        areaServed: { "@type": "City", name: "Пазарджик" }
-      });
+        };
+      }
+      upsertJsonLd("seo-product", product);
 
       upsertJsonLd(
         "seo-breadcrumbs",
@@ -265,6 +298,57 @@
         image,
         type: "product"
       });
+    },
+    setCatalogItems(items, total, start = 0) {
+      if (!Array.isArray(items) || !items.length) return;
+      upsertJsonLd("seo-catalog-items", {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        name: "Каталог врати Пазарджик",
+        numberOfItems: total || items.length,
+        itemListElement: items.map((door, index) => ({
+          "@type": "ListItem",
+          position: start + index + 1,
+          name: [door.serie, door.model, door.color].filter(Boolean).join(" "),
+          url: absoluteUrl(`page-door-detail.html?id=${encodeURIComponent(door.id)}`)
+        }))
+      });
+    },
+    syncCatalogQuery(resultCount) {
+      if (page !== "catalog") return;
+      const params = new URLSearchParams(window.location.search);
+      const production = params.get("production") || "";
+      const serie = params.get("serie") || "";
+      const category = params.get("category") || "";
+      const thin = production === "bulgarian" || ["bath", "fire", "service"].includes(category);
+      const noResults = typeof resultCount === "number" && resultCount === 0;
+      if (thin || noResults) {
+        ensureMeta("name", "robots", NOINDEX);
+        ensureLink("canonical", absoluteUrl("catalog-blind-doors.html"));
+        return;
+      }
+      ensureMeta("name", "robots", INDEX);
+      if (!serie && production !== "turkish" && production !== "china") {
+        document.title = initialTitle;
+        ensureMeta("name", "description", initialDescription);
+        ensureLink("canonical", absoluteUrl("catalog-blind-doors.html"));
+        return;
+      }
+      const bits = [serie, productionLabel(production)].filter(Boolean);
+      const label = bits.join(" ");
+      const title = `${label} врати Пазарджик | ДИДАЕМ`;
+      const description = `${label} врати с доставка и монтаж в Пазарджик от ДИДАЕМ. Изберете модел и изпратете запитване.`;
+      document.title = title;
+      ensureMeta("name", "description", description);
+      const query = new URLSearchParams();
+      if (serie) query.set("serie", serie);
+      if (production === "turkish" || production === "china") query.set("production", production);
+      window.DIDAEM_SEO.setSocial({
+        title,
+        description,
+        url: `catalog-blind-doors.html?${query.toString()}`,
+        image: DEFAULT_IMAGE
+      });
     }
   };
 
@@ -279,5 +363,18 @@
   ensureMeta("name", "geo.placename", "Пазарджик");
   ensureMeta("name", "geo.position", "42.1928;24.3336");
   ensureMeta("name", "ICBM", "42.1928, 24.3336");
-  ensureMeta("name", "robots", "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1");
+  ensureMeta("name", "robots", INDEX);
+
+  const params = new URLSearchParams(window.location.search);
+  if (page === "door" && !params.get("id")) {
+    ensureMeta("name", "robots", NOINDEX);
+    document.title = "Вратата не е намерена | ДИДАЕМ";
+  }
+  if (page === "contact" && params.toString()) {
+    ensureMeta("name", "robots", NOINDEX);
+    ensureLink("canonical", absoluteUrl("page-contact.html"));
+  }
+  if (page === "catalog") {
+    window.DIDAEM_SEO.syncCatalogQuery();
+  }
 })();

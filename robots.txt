@@ -4,5 +4,10 @@ Allow: /
 Disallow: /assets/vendors/
 Disallow: /.npm-cache/
 Disallow: /.vscode/
+Disallow: /page-contact.html?
+Disallow: /*?production=bulgarian
+Disallow: /*?category=bath
+Disallow: /*?category=fire
+Disallow: /*?category=service
 
 Sitemap: https://didaem.com/sitemap.xml
