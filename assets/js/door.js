@@ -327,7 +327,7 @@ const renderDoor = (door, seriesData = []) => {
 
   const image = document.getElementById("doorImage");
   if (image && door.id) {
-    image.src = `assets/images/doors/${door.id}.png?v=3`;
+    image.src = `assets/images/doors/${door.id}.jpg?v=4`;
     image.alt = title;
   }
 

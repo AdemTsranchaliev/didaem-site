@@ -161,7 +161,7 @@ document.addEventListener("DOMContentLoaded", () => {
       id,
       title: fullModel,
       meta: metaParts.join(" · "),
-      image: id ? `assets/images/doors/${id}.png?v=3` : "",
+      image: id ? `assets/images/doors/${id}.jpg?v=4` : "",
       url: relativeUrl,
       subject: `Запитване за врата ${fullModel}`,
       message: [

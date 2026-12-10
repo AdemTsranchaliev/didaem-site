@@ -250,7 +250,7 @@
       if (!door?.id) return;
       const title = [door.serie, door.model].filter(Boolean).join(" / ") || "Врата";
       const url = absoluteUrl(`page-door-detail.html?id=${encodeURIComponent(door.id)}`);
-      const image = absoluteUrl(`assets/images/doors/${door.id}.png`);
+      const image = absoluteUrl(`assets/images/doors/${door.id}.jpg`);
       const description =
         door.lead ||
         `${title}${door.color ? ` — цвят ${door.color}` : ""}. Врата с доставка и монтаж в Пазарджик от ДИДАЕМ.`;
